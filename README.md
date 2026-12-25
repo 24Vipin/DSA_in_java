@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/24Vipin/DSA_in_java/tree/master/0031-next-permutation) |
 | [0073-set-matrix-zeroes](https://github.com/24Vipin/DSA_in_java/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/24Vipin/DSA_in_java/tree/master/0074-search-a-2d-matrix) |
 ## Binary Search
@@ -19,4 +20,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/24Vipin/DSA_in_java/tree/master/0073-set-matrix-zeroes) |
+## Two Pointers
+|  |
+| ------- |
+| [0031-next-permutation](https://github.com/24Vipin/DSA_in_java/tree/master/0031-next-permutation) |
 <!---LeetCode Topics End-->
