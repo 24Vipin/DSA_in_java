@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/24Vipin/DSA_in_java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/24Vipin/DSA_in_java/tree/master/0073-set-matrix-zeroes) |
 ## Two Pointers
 |  |
@@ -38,4 +39,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/24Vipin/DSA_in_java/tree/master/0056-merge-intervals) |
+## String
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/24Vipin/DSA_in_java/tree/master/0003-longest-substring-without-repeating-characters) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/24Vipin/DSA_in_java/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
