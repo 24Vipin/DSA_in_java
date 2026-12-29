@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/24Vipin/DSA_in_java/tree/master/0031-next-permutation) |
+| [0054-spiral-matrix](https://github.com/24Vipin/DSA_in_java/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/24Vipin/DSA_in_java/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/24Vipin/DSA_in_java/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/24Vipin/DSA_in_java/tree/master/0074-search-a-2d-matrix) |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/24Vipin/DSA_in_java/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/24Vipin/DSA_in_java/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/24Vipin/DSA_in_java/tree/master/0074-search-a-2d-matrix) |
 ## Hash Table
@@ -47,4 +49,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/24Vipin/DSA_in_java/tree/master/0003-longest-substring-without-repeating-characters) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/24Vipin/DSA_in_java/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
