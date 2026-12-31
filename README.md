@@ -10,11 +10,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/24Vipin/DSA_in_java/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/24Vipin/DSA_in_java/tree/master/0074-search-a-2d-matrix) |
 | [0238-product-of-array-except-self](https://github.com/24Vipin/DSA_in_java/tree/master/0238-product-of-array-except-self) |
+| [0287-find-the-duplicate-number](https://github.com/24Vipin/DSA_in_java/tree/master/0287-find-the-duplicate-number) |
 | [0560-subarray-sum-equals-k](https://github.com/24Vipin/DSA_in_java/tree/master/0560-subarray-sum-equals-k) |
 ## Binary Search
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/24Vipin/DSA_in_java/tree/master/0074-search-a-2d-matrix) |
+| [0287-find-the-duplicate-number](https://github.com/24Vipin/DSA_in_java/tree/master/0287-find-the-duplicate-number) |
 ## Matrix
 |  |
 | ------- |
@@ -31,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/24Vipin/DSA_in_java/tree/master/0031-next-permutation) |
+| [0287-find-the-duplicate-number](https://github.com/24Vipin/DSA_in_java/tree/master/0287-find-the-duplicate-number) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -56,4 +59,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/24Vipin/DSA_in_java/tree/master/0054-spiral-matrix) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/24Vipin/DSA_in_java/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/24Vipin/DSA_in_java/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/24Vipin/DSA_in_java/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
